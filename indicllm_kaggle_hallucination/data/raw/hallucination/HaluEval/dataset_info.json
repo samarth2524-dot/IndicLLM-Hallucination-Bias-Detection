@@ -1,0 +1,44 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "qa_samples",
+  "dataset_name": "halu_eval",
+  "dataset_size": 5112196,
+  "description": "",
+  "download_size": 3427901,
+  "features": {
+    "knowledge": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "question": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "answer": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "hallucination": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 8540097,
+  "splits": {
+    "data": {
+      "name": "data",
+      "num_bytes": 5112196,
+      "num_examples": 10000,
+      "dataset_name": "halu_eval"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

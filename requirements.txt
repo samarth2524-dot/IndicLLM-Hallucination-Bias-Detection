@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+torch
+transformers
+sentencepiece
+datasets
+pyarrow
+joblib
+protobuf
